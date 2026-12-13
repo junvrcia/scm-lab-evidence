@@ -1,0 +1,1 @@
+A code review checks the changes in my pull request before they are merged. A formal configuration audit is a structured check that the complete product and its records meet approved requirements and are properly documented. It is broader than reviewing one pull request.
